@@ -1,0 +1,341 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    height: 130px;
+}
+
+li {
+    color: black;
+    font-weight: 700;
+    list-style-type: none;
+}
+
+.sahifa li {
+    text-transform: uppercase;
+}
+
+.nav_container {
+    margin: -75px 20px 20px 800px;
+    width: 1000px;
+    /* border: 2px solid aqua; */
+    display: flex;
+    
+}
+
+.sahifa {
+    gap: 20px;
+    height: 50px;
+    width: 900px;
+    display: flex;
+    align-items: center;
+    /* border: 2px solid green; */
+    text-align: center;
+}
+
+
+
+.img_container {
+    font-size: 50px;
+    align-items: center;
+    margin-left: 330px;
+    margin-top: 30px;
+    width: 400px;
+    height: 80px;
+    /* border: 2px solid red; */
+}
+
+a {
+    text-decoration: none;
+}
+.nav_register {
+    width: 180px;
+    height: 30px;
+    background-color: rgb(239, 149, 59);
+    margin-top: -10px;
+    margin-left: 50px;
+    display: flex;
+    align-items: center;
+
+      padding: 21px 20px;
+    background-color: orange;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.nav_register:hover {
+    cursor: pointer;
+    
+    opacity: 0.7;
+}
+
+
+
+
+  .li_nav:hover {
+
+    cursor: pointer;
+    color: orange;
+  }
+
+
+
+
+.main_pyth {
+    margin-top: -40px;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1d1a17;
+    padding: 80px 100px;
+    position: relative;
+    height: 600px;
+    z-index: 1;
+}
+
+.main_buyurt h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.main_buyurt p {
+    color: white;
+    font-size: 22px;
+    max-width: 550px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.main_buyurt {
+    position: relative;
+    z-index: 3;
+}
+
+.main_buyurt::before {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 5px;
+    background-color: orange;
+    position: absolute;
+    top: -30px;
+    left: 0;
+}
+
+.btn-click {
+    padding: 12px 20px;
+    background-color: orange;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-click:hover {
+    opacity: 0.8    ;
+
+}
+
+.kitob {
+    margin-top: -250px;
+    margin-right: 540px;
+    position: relative;
+    z-index: 2;
+}
+
+.kitob img {
+    position: absolute;
+    margin-top: -120px;
+    width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+    position: absolute;
+    z-index: 3;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 24px 24px 0px 0px rgba(255, 117, 0, 0.6);
+}
+
+.kitob::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: orange;
+    bottom: -30px;
+    right: -30px;
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.main_nega {
+    margin-top: 240px;
+    margin-left: 200px;
+    width: 1600px;
+}
+
+.h1nega {
+    font-size: 70px;
+    font-weight: bold;
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.h1nega::before {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background-color: orange;
+    top: -20px;
+    left: 0;
+    border-radius: 2px;
+}
+
+.nega_cards {
+    display: flex;
+    gap: 80px;
+}
+
+.nega_card {
+    width: 350px;
+    text-align: center;
+}
+
+.icon_circle {
+    background-color: #FFEBDD;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+.icon_circle img {
+    width: 50px;
+    height: 50px;
+}
+
+.nega_card h3 {
+    font-size: 43px;
+    margin-bottom: 10px;
+}
+
+.nega_card h3 span {
+    font-weight: bold;
+    background-color: #DDE6FF;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+.nega_card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+.bolalar_book {
+    border-radius: 9px;
+    background-color:  #1d1a17;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 250px;
+    width: 1500px;
+    height: 600px;
+    margin-left: 200px;
+}
+
+.bollalar_text {
+    padding: 5px;
+    margin-top: 150px;
+    margin-left: 90px;
+}
+
+.bolalar_book_img {
+    width: 500px;
+    height: 500px;
+    margin-top: -90px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+    background-color: #f9f9f9;
+    padding: 40px 100px;
+    font-family: sans-serif;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-divider {
+    margin: 30px 0;
+    border: none;
+    border-top: 1px solid #ccc;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 30px 20px 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+    color: #222;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.footer-links li:hover {
+    cursor: pointer;
+    color: orange;
+}
+
+.footer-socials i {
+
+    font-size: 30px;
+}
+
+.footer {
+    margin-top: 160px;
+}
+
+img:hover{
+    cursor: pointer;
+}
